@@ -1,0 +1,8 @@
+Flows analysed: 288
+Total traffic: 55.47 MB
+Average throughput: 0.062 Mbps
+Peak throughput: 1.132 Mbps
+Average bytes per packet: 757.0
+Denied flows: 27
+Unique sources: 6
+Unique destinations: 5

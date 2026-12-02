@@ -1,0 +1,4 @@
+"protocol","flows","total_bytes","total_packets","avg_mbps","peak_mbps","denied_flows","share_percent"
+"TCP",96,18856000,24240,0.063,0.923,9,33.99
+"UDP",96,18329184,23952,0.067,1.072,9,33.04
+"ICMP",96,18285280,24144,0.056,1.132,9,32.96
